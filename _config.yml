@@ -1,0 +1,4 @@
+# Non pubblicare i file di lavoro per le AI
+exclude:
+  - STATUS.md
+  - AGENTS.md

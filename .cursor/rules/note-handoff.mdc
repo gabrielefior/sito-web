@@ -1,0 +1,11 @@
+---
+description: Stato condiviso del progetto (STATUS.md) da leggere all'inizio e aggiornare alla fine
+alwaysApply: true
+---
+Questo progetto viene ripreso anche da altri agenti e dispositivi (Grok Build, Cursor da iPhone, ChatGPT, agenti cloud) che NON vedono la cronologia di questa chat.
+
+Segui `AGENTS.md` nella radice del repository:
+- all'inizio: `git pull --rebase` e leggi `STATUS.md`;
+- alla fine di ogni attività significativa, prima dell'ultima risposta: aggiorna `STATUS.md` (In breve, Ultimo aggiornamento, Stato attuale, Prossimi passi, Decisioni, una riga datata in cima al Registro), poi commit e push.
+
+(`STATUS.md` sostituisce il vecchio `NOTE.md`.)
